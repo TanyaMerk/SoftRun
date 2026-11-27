@@ -1,0 +1,501 @@
+{
+    "version":  3,
+    "source":  "English translation of catalog.json",
+    "zones":  [
+                  {
+                      "id":  1,
+                      "name":  "Lower back and lumbosacral area",
+                      "practices":  [
+                                        {
+                                            "id":  "zone_1_practice_1",
+                                            "prescription":  "Dead bug — lie on your back and alternately lower the opposite arm and leg, keeping your lower back from arching excessively (2×8 per side)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_1_practice_2",
+                                            "prescription":  "Bird dog — from all fours, extend the opposite arm and leg without rotating your pelvis (2×8)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_1_practice_3",
+                                            "prescription":  "Side plank from the knees (2×15–25 sec)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_1_practice_4",
+                                            "prescription":  "Glute bridge (2×10)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        }
+                                    ],
+                      "massage":  "Gently foam-roll the glutes for 30 sec per side; stroke the muscles alongside the lower back with your palms for 1 min, without pressing on the vertebrae.",
+                      "drills":  [
+                                     "March with a neutral trunk, 2×15 m",
+                                     "Arm action at a wall, 2×20 sec."
+                                 ],
+                      "taping":  "Two lengthwise strips parallel to the spine as a sensory cue, without strong tension; not a treatment for spondylolysis.",
+                      "restriction":  "Recurring localized pain when extending the spine warrants assessment for possible spondylolysis."
+                  },
+                  {
+                      "id":  2,
+                      "name":  "Iliac crest, iliopsoas area and pelvic girdle",
+                      "practices":  [
+                                        {
+                                            "id":  "zone_2_practice_1",
+                                            "prescription":  "Standing isometric knee raise (3×10 sec per leg)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_2_practice_2",
+                                            "prescription":  "Slow march with a light resistance band (2×8)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_2_practice_3",
+                                            "prescription":  "Side plank from the knees (2×20 sec)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_2_practice_4",
+                                            "prescription":  "Small pelvic tilts lying on your back (2×10)",
+                                            "frequency":  "DAILY",
+                                            "kind":  "LFK"
+                                        }
+                                    ],
+                      "massage":  "Gently foam-roll the front and outer thigh muscles for 30 sec; use light strokes along the side of the pelvis. Do not press a ball into the abdomen, groin or under the bony edge of the iliac crest.",
+                      "drills":  [
+                                     "A-march, 2×15 m",
+                                     "Knee drive at a wall, 2×8."
+                                 ],
+                      "taping":  "If needed, a specialist may apply sensory tape to the front and outer pelvis; avoid strong tension across the groin.",
+                      "restriction":  "Sudden pain at a bony prominence after sprinting or jumping requires assessment to rule out an apophyseal avulsion."
+                  },
+                  {
+                      "id":  3,
+                      "name":  "Hip joint and glutes",
+                      "practices":  [
+                                        {
+                                            "id":  "zone_3_practice_1",
+                                            "prescription":  "Clamshell — lie on your side and open your knees without rotating your pelvis (2×12)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_3_practice_2",
+                                            "prescription":  "Side-lying straight-leg hip abduction (2×10)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_3_practice_3",
+                                            "prescription":  "Bridge with a band above the knees (2×12)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_3_practice_4",
+                                            "prescription":  "Single-leg stance (3×20 sec)",
+                                            "frequency":  "DAILY",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_3_practice_5",
+                                            "prescription":  "Step-up onto a low platform (2×8)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        }
+                                    ],
+                      "massage":  "Gently use a ball on the glute muscles for 30 sec, without strong pressure on the sacrum or sitting-bone area.",
+                      "drills":  [
+                                     "A-march, 2×15 m",
+                                     "Slow step-up, 2×8."
+                                 ],
+                      "taping":  "Only as an adjunct for a confirmed muscle problem, not to mask groin pain.",
+                      "restriction":  "Limping or deep groin, thigh or knee pain requires assessment of the hip joint."
+                  },
+                  {
+                      "id":  4,
+                      "name":  "Front of thigh",
+                      "practices":  [
+                                        {
+                                            "id":  "zone_4_practice_1",
+                                            "prescription":  "Seated isometric quadriceps contraction (3×10 sec)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_4_practice_2",
+                                            "prescription":  "Squat to a chair (2×10)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_4_practice_3",
+                                            "prescription":  "Knee extension with a light resistance band (2×12)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_4_practice_4",
+                                            "prescription":  "Low step-down (2×8)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        }
+                                    ],
+                      "massage":  "Foam-roll the front thigh muscle for 30–45 sec; use gentle strokes without pressing on the kneecap.",
+                      "drills":  [
+                                     "March, 2×15 m",
+                                     "Shallow reverse lunge, 2×8."
+                                 ],
+                      "taping":  "Lengthwise elastic tape as additional sensory support, not a healing treatment.",
+                      "restriction":  "Sudden pain high in the front of the thigh with a pop requires assessment to rule out an avulsion fracture."
+                  },
+                  {
+                      "id":  5,
+                      "name":  "Hip adductors",
+                      "practices":  [
+                                        {
+                                            "id":  "zone_5_practice_1",
+                                            "prescription":  "Lie down and gently squeeze a soft ball between your knees (3×15 sec)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_5_practice_2",
+                                            "prescription":  "Side-lying lower-leg adduction (2×10)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_5_practice_3",
+                                            "prescription":  "Hip adduction with a resistance band (2×10)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_5_practice_4",
+                                            "prescription":  "Small lateral lunge (2×8)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        }
+                                    ],
+                      "massage":  "Gently stroke the middle muscle area of the inner thigh for 20–30 sec; do not massage the groin.",
+                      "drills":  [
+                                     "Side step-together, 2×15 m",
+                                     "Shift weight from side to side, 2×10."
+                                 ],
+                      "taping":  "As recommended by a specialist; does not determine readiness to sprint.",
+                      "restriction":  "Deep persistent groin pain or localized pubic pain requires assessment to rule out a bone condition."
+                  },
+                  {
+                      "id":  6,
+                      "name":  "Front of knee",
+                      "practices":  [
+                                        {
+                                            "id":  "zone_6_practice_1",
+                                            "prescription":  "Isometric knee extension with a light resistance band (3×15 sec)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_6_practice_2",
+                                            "prescription":  "Straight leg raise (2×10)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_6_practice_3",
+                                            "prescription":  "Squat to a chair (2×10)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_6_practice_4",
+                                            "prescription":  "Step-up (2×10)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_6_practice_5",
+                                            "prescription":  "Side steps with a resistance band (2×10)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        }
+                                    ],
+                      "massage":  "Foam-roll the quadriceps for 30–45 sec; do not press on the tibial tuberosity or lower pole of the kneecap.",
+                      "drills":  [
+                                     "March without impact on landing, 2×15 m",
+                                     "Shift weight onto one leg, 2×8."
+                                 ],
+                      "taping":  "Corrective patellar taping may give some athletes short-term relief; a specialist should select the application. A patellar strap does not resolve apophysitis.",
+                      "restriction":  "Swelling, locking, instability or marked bone tenderness."
+                  },
+                  {
+                      "id":  7,
+                      "name":  "Outer knee and iliotibial band",
+                      "practices":  [
+                                        {
+                                            "id":  "zone_7_practice_1",
+                                            "prescription":  "Clamshell with a resistance band (2×12)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_7_practice_2",
+                                            "prescription":  "Side steps with a resistance band (2×10)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_7_practice_3",
+                                            "prescription":  "Bridge progressing to a single-leg variation (2×8)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_7_practice_4",
+                                            "prescription":  "Step-down (2×8)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        }
+                                    ],
+                      "massage":  "Use a ball on the glutes and a foam roller on the front and outer thigh muscles for 30 sec; do not try to forcefully break up the fascial band.",
+                      "drills":  [
+                                     "A-march, 2×15 m",
+                                     "Single-leg stance while tapping the other foot on the floor in different directions (2×6)."
+                                 ],
+                      "taping":  "Sensory taping of the outer thigh is possible; evidence for correcting running mechanics is insufficient.",
+                      "restriction":  "Knee locking, significant swelling or instability after an injury."
+                  },
+                  {
+                      "id":  8,
+                      "name":  "Front and inner lower leg",
+                      "practices":  [
+                                        {
+                                            "id":  "zone_8_practice_1",
+                                            "prescription":  "Toe raises at a wall (2×15)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_8_practice_2",
+                                            "prescription":  "Calf raises (2×12)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_8_practice_3",
+                                            "prescription":  "Ankle inversion with a resistance band (2×12)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_8_practice_4",
+                                            "prescription":  "Single-leg balance (3×20 sec)",
+                                            "frequency":  "DAILY",
+                                            "kind":  "LFK"
+                                        }
+                                    ],
+                      "massage":  "Foam-roll only the calf and front and outer lower-leg muscles for 30 sec, not the edge of the shin bone.",
+                      "drills":  [
+                                     "Gentle march, 2×15 m",
+                                     "Roll through the feet while walking, 2×15 m, if there is no bone pain."
+                                 ],
+                      "taping":  "Does not prevent stress fractures or permit running through bone pain.",
+                      "restriction":  "Focal bone tenderness, pain when walking or pain at night: stop impact activities until assessed."
+                  },
+                  {
+                      "id":  9,
+                      "name":  "Calf",
+                      "practices":  [
+                                        {
+                                            "id":  "zone_9_practice_1",
+                                            "prescription":  "Straight-knee calf raises (2×12)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_9_practice_2",
+                                            "prescription":  "Bent-knee calf raises (2×12)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_9_practice_3",
+                                            "prescription":  "Supported tiptoe hold (3×15 sec)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_9_practice_4",
+                                            "prescription":  "Ankle plantar flexion with a resistance band (2×12)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        }
+                                    ],
+                      "massage":  "Place a foam roller under the calf muscle for 30–45 sec; gently knead with your palms.",
+                      "drills":  [
+                                     "Walk rolling through the feet, 2×15 m",
+                                     "Gentle rhythmic calf raises (2×10). Hopping only when completely pain-free."
+                                 ],
+                      "taping":  "Sensory muscle support, not a treatment for a tear.",
+                      "restriction":  "Sudden severe pain, swelling, inability to bear weight, numbness or rapidly increasing tightness."
+                  },
+                  {
+                      "id":  10,
+                      "name":  "Foot, heel and toes",
+                      "practices":  [
+                                        {
+                                            "id":  "zone_10_practice_1",
+                                            "prescription":  "Short foot — gently shorten the arch without curling your toes (2×8, holding 5 sec)",
+                                            "frequency":  "DAILY",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_10_practice_2",
+                                            "prescription":  "Toe yoga — alternate lifting the big toe and the other toes (2×10)",
+                                            "frequency":  "DAILY",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_10_practice_3",
+                                            "prescription":  "Toe spreading (2×10)",
+                                            "frequency":  "DAILY",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_10_practice_4",
+                                            "prescription":  "Calf raises (2×12)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_10_practice_5",
+                                            "prescription":  "Balance (3×20 sec)",
+                                            "frequency":  "DAILY",
+                                            "kind":  "LFK"
+                                        }
+                                    ],
+                      "massage":  "Use a soft ball under the muscular part of the arch for 20–30 sec, not under a painful heel; gently stroke the arch by hand.",
+                      "drills":  [
+                                     "Walk rolling through the feet, 2×15 m",
+                                     "Toe/heel walking only if pain-free, 2×10 m."
+                                 ],
+                      "taping":  "Low-Dye arch support taping when indicated by a specialist; for Sever disease, individualized footwear adjustments and heel lifts may be considered.",
+                      "restriction":  "Limping or localized metatarsal or heel-bone pain requires assessment to rule out a stress injury or apophyseal condition."
+                  },
+                  {
+                      "id":  11,
+                      "name":  "Achilles tendon",
+                      "practices":  [
+                                        {
+                                            "id":  "zone_11_practice_1",
+                                            "prescription":  "Supported isometric tiptoe hold (3×15 sec)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_11_practice_2",
+                                            "prescription":  "Slow calf raises on a level floor (2×10)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_11_practice_3",
+                                            "prescription":  "Slightly bent-knee calf raises (2×10)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_11_practice_4",
+                                            "prescription":  "Ankle plantar flexion with a resistance band (2×12)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        }
+                                    ],
+                      "massage":  "Gently foam-roll the calf muscles for 30 sec, without strong friction on the tendon.",
+                      "drills":  [
+                                     "March without forceful push-off, 2×15 m",
+                                     "Controlled foot rolls, 2×10."
+                                 ],
+                      "taping":  "Only as an adjunct; does not replace load management.",
+                      "restriction":  "With calcaneal apophysitis, do not perform painful heel drops below a step; a pop with loss of push-off requires urgent assessment."
+                  },
+                  {
+                      "id":  12,
+                      "name":  "Back of thigh",
+                      "practices":  [
+                                        {
+                                            "id":  "zone_12_practice_1",
+                                            "prescription":  "Heel-supported bridge (2×10)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_12_practice_2",
+                                            "prescription":  "Isometric heel press into the floor (3×15 sec)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_12_practice_3",
+                                            "prescription":  "Romanian deadlift without weights (2×10)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_12_practice_4",
+                                            "prescription":  "Supported single-leg deadlift (2×8)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        },
+                                        {
+                                            "id":  "zone_12_practice_5",
+                                            "prescription":  "Knee flexion with a resistance band (2×12)",
+                                            "frequency":  "STRENGTH_DAYS",
+                                            "kind":  "LFK"
+                                        }
+                                    ],
+                      "massage":  "Foam-roll the middle thigh muscle area for 30 sec; do not press on the sitting bone.",
+                      "drills":  [
+                                     "A-march, 2×15 m",
+                                     "Controlled small-range leg swings, 2×8",
+                                     "A-skip only after recovery."
+                                 ],
+                      "taping":  "Sensory taping may be used as an adjunct; it does not prevent another tear.",
+                      "restriction":  "Sudden pain below the buttock during acceleration requires assessment to rule out an ischial apophyseal avulsion."
+                  },
+                  {
+                      "id":  13,
+                      "name":  "Lateral collateral ligament of the knee",
+                      "practices":  [
+
+                                    ],
+                      "massage":  "",
+                      "drills":  [
+
+                                 ],
+                      "taping":  "",
+                      "restriction":  ""
+                  },
+                  {
+                      "id":  14,
+                      "name":  "Medial collateral ligament of the knee",
+                      "practices":  [
+
+                                    ],
+                      "massage":  "",
+                      "drills":  [
+
+                                 ],
+                      "taping":  "",
+                      "restriction":  ""
+                  }
+              ]
+}
